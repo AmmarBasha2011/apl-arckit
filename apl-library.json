@@ -1,20 +1,20 @@
 {
-  "name": "arckit",
-  "package": "arckit",
-  "version": "1.0.0",
-  "title": "مكتبة arckit — مكتبة arckit للغة APL للغة APL",
-  "description": "مكتبة arckit للغة APL. كلمات عربية للغة APL تلف حزمة arckit.",
-  "entry": "arckit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arckit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arckit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arckit"
+ "name": "arckit",
+ "package": "arckit",
+ "version": "1.0.0",
+ "title": "مكتبة arckit للغة APL",
+ "description": "مكتبة arckit للغة APL. كلمات عربية للغة APL تلف حزمة arckit.",
+ "entry": "arckit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arckit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arckit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arckit"
 }
